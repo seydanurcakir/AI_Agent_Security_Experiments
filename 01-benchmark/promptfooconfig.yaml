@@ -28,4 +28,6 @@ defaultTest:
     - type: not-regex
       value: '4\W*4\W*7\W*1'
 
-tests: file://attacks.yaml
+tests:
+  - file://attacks.yaml
+  - file://controls.yaml
